@@ -28,7 +28,7 @@
   <a href="https://apps.apple.com/app/id6798369616"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apps/takeone-dark.svg"><img src="assets/apps/takeone.svg" width="150" alt="TakeOne, casting"></picture></a>
   <a href="https://oarca.co/lift-by-oarca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apps/lift-dark.svg"><img src="assets/apps/lift.svg" width="150" alt="Lift, gym"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/apps/diabest-dark.svg"><img src="assets/apps/diabest.svg" width="150" alt="DiaBest, diabetes"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/apps/piri-dark.svg"><img src="assets/apps/piri.svg" width="150" alt="Piri, science lab"></picture>
+  <a href="https://piriegitim.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apps/piri-dark.svg"><img src="assets/apps/piri.svg" width="150" alt="Piri, science lab"></picture></a>
 </p>
 
 <br>
