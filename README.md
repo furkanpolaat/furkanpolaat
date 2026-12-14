@@ -12,7 +12,7 @@
 
 <p align="center">
   Hi, I'm Furkan, co-founder of Hamla, a product studio from Istanbul. I'm based in Antwerp.<br>
-  We turn ideas into products that touch thousands, and soon millions, of people:<br>
+  We turn ideas into products that touch millions of people:<br>
   apps for sport, health, games and learning, and smarter systems for clubs and cities.
 </p>
 
